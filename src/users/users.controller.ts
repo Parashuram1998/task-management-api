@@ -46,7 +46,7 @@ export class UsersController {
   }
 
   @Patch('me')
-  updateMyProfile(
+  updateProfile(
     @CurrentUser() user: { userId: number; email: string; role: Role },
     @Body() updateProfileDto: UpdateProfileDto,
   ) {
