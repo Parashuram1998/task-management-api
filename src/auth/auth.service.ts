@@ -18,7 +18,7 @@ export class AuthService {
   ) {}
 
   async register(registerDto: RegisterDto) {
-    const { name, email, password } = registerDto;
+    const { email, password } = registerDto;
 
     const existingUser = await this.prisma.user.findUnique({
       where: { email },
